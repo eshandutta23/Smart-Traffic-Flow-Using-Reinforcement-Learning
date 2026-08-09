@@ -57,3 +57,15 @@ Google Colab used for running and visualizing simulations.
 
 Tech Stack: Python , Numpy , Matplotlib (visualization of training results and performance metrics), Q-Learning? Deep Q-Learning algorithm (used to train the traffic signal controller to make optimal decisions).
 
+## Architecture Diagram
+
+Below is the responsive architecture diagram for the smart traffic flow optimization system using reinforcement learning:
+
+![Architecture Diagram](architecture-diagram.svg)
+
+The diagram highlights the main flow:
+- Traffic simulation of vehicles, queues, and intersection states
+- RL agent decision-making for phase changes
+- Reward system based on waiting time and traffic flow
+- Performance feedback loop for learning
+

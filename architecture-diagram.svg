@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet">
+  <style>
+    .bg { fill: #0f172a; }
+    .panel { fill: #111827; stroke: #4f46e5; stroke-width: 4; filter: drop-shadow(0 8px 20px rgba(15,23,42,0.35)); }
+    .block { fill: #1f2937; stroke: #60a5fa; stroke-width: 3; }
+    .text { fill: #e2e8f0; font-family: Inter, sans-serif; font-weight: 600; }
+    .subtext { fill: #94a3b8; font-family: Inter, sans-serif; font-size: 24px; }
+    .arrow { fill: none; stroke: #38bdf8; stroke-width: 8; marker-end: url(#arrowhead); }
+    .label { fill: #c7d2fe; font-family: Inter, sans-serif; font-size: 22px; }
+    .hint { fill: #a5b4fc; font-family: Inter, sans-serif; font-size: 20px; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="800" rx="32" />
+  <rect class="panel" x="40" y="40" width="1120" height="720" rx="40" />
+
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8" />
+    </marker>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+
+  <text class="text" x="100" y="110" font-size="42">Smart Traffic Flow Optimization</text>
+  <text class="subtext" x="100" y="150">Reinforcement Learning architecture for adaptive traffic signal control</text>
+
+  <rect class="block" x="100" y="200" width="380" height="160" rx="28" />
+  <text class="text" x="120" y="250" font-size="28">Traffic Simulation</text>
+  <text class="hint" x="120" y="290">Vehicles arrive, queue updates,</text>
+  <text class="hint" x="120" y="320">lane occupancy, intersection state</text>
+
+  <rect class="block" x="720" y="200" width="380" height="160" rx="28" />
+  <text class="text" x="740" y="250" font-size="28">Reward System</text>
+  <text class="hint" x="740" y="290">Negative waiting time penalty</text>
+  <text class="hint" x="740" y="320">Positive flow improvement reward</text>
+
+  <rect class="block" x="410" y="430" width="380" height="180" rx="28" />
+  <text class="text" x="450" y="490" font-size="28">RL Agent</text>
+  <text class="hint" x="450" y="530">Observes state, chooses action,</text>
+  <text class="hint" x="450" y="560">updates policy via learning</text>
+
+  <g>
+    <circle cx="600" cy="520" r="120" fill="url(#gradient)" opacity="0.18" />
+    <circle cx="600" cy="520" r="80" fill="#111827" stroke="#38bdf8" stroke-width="6" />
+    <text class="text" x="540" y="520" font-size="24">Action</text>
+    <text class="hint" x="530" y="560">Phase change / hold</text>
+  </g>
+
+  <path class="arrow" d="M 480 320 C 540 370 660 370 720 320" />
+  <path class="arrow" d="M 600 460 L 600 370" />
+  <path class="arrow" d="M 600 580 L 600 640" />
+  <path class="arrow" d="M 540 700 C 540 720 460 720 460 740 C 460 760 540 760 540 780" />
+
+  <text class="label" x="550" y="380">State</text>
+  <text class="label" x="880" y="290">Reward</text>
+
+  <path class="arrow" d="M 470 500 C 420 520 420 620 470 640" />
+  <path class="arrow" d="M 830 360 C 870 430 870 520 830 590" />
+  <path class="arrow" d="M 590 700 C 610 710 690 710 720 720" />
+
+  <g>
+    <rect x="80" y="640" width="1040" height="90" rx="30" fill="#111827" stroke="#60a5fa" stroke-width="3" />
+    <text class="text" x="120" y="690" font-size="28">Performance Feedback</text>
+    <text class="hint" x="120" y="725">Training metrics, congestion reduction, cycle timing improvement</text>
+  </g>
+</svg>
